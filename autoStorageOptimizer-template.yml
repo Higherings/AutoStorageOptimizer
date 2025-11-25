@@ -195,7 +195,7 @@ Resources:
       Role: !GetAtt TemplateRole.Arn
       Timeout: 300
       Handler: autostorageoptimizer.lambda_handler
-      Runtime: python3.10
+      Runtime: python3.14
       MemorySize: 256
       Tags:
         -
