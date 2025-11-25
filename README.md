@@ -1,6 +1,6 @@
 # AutoStorageOptimizer
 Easy to configure automation to automatically apply AWS Compute Optimizer recommendations on EBS volumes
-It uses CloudFormation, Lambda (Python 3.10), CloudWatch Events and AWS Compute Optimizer (Compute Optimizer should be already working on the account)
+It uses CloudFormation, Lambda (Python 3.14), CloudWatch Events and AWS Compute Optimizer (Compute Optimizer should be already working on the account)
 
 You can select the day to check the recommendatios, set the time when should be apply.
 
