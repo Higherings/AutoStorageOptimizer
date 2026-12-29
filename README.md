@@ -10,7 +10,7 @@ You can define a TAG to select the EBS Volumes SKIPPED by the Automation. You ca
 
 If it's not working on your Region create an Issue and I will fix it.
 
-> Version 1.0.0
+> Version 2.0.0
 
 ### Files:
 - autoStorageOptimizer-template.yml, CloudFormation template to Run in your account, it is already in a public S3 bucket
