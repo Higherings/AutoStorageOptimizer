@@ -1,5 +1,5 @@
-# igarcia 2023-05
-# Version 1.0.0
+# igarcia 2026-12
+# Version 2.0.0
 # Automation for Compute Optimizer Recommendations for EBS (Storage)
 # Create a Scheduled Lambda with CloudWatch Event to implements Compute Optimizer Recommendations changes on EBS Volumes
 # Resources to create: Lambda, CloudWatch Event, IAM Role, SNS Topic
@@ -7,7 +7,7 @@
 # Now You can specify exceptions of EBS types to not use
 
 AWSTemplateFormatVersion: 2010-09-09
-Description: Template to automate the Compute Optimizer Recommendations for EBS changes - v1.0.0
+Description: Template to automate the Compute Optimizer Recommendations for EBS changes - v2.0.0
 
 Metadata:
   AWS::CloudFormation::Interface:
